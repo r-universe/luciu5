@@ -2,6 +2,13 @@
   {
     "package": "antitrust",
     "url": "https://github.com/luciu5/antitrust",
+    "via": ["competitiontoolbox"],
+    "branch": "b83a94d4bcd194e42585e552cc093c6c161ebb79",
+    "from": "competitiontoolbox"
+  },
+  {
+    "package": "antitrust",
+    "url": "https://github.com/luciu5/antitrust",
     "via": ["trade"],
     "branch": "5e8f23e6af5afbc124c19ed992ccd51ec6027dfb",
     "from": "trade"
@@ -9,8 +16,29 @@
   {
     "package": "coordination",
     "url": "https://github.com/luciu5/coordination",
+    "via": ["competitiontoolbox"],
+    "branch": "d69b602ff56919fd60b76ec2a9e7c5ec2adf0679",
+    "from": "competitiontoolbox"
+  },
+  {
+    "package": "coordination",
+    "url": "https://github.com/luciu5/coordination",
     "via": ["trade"],
     "branch": "b7e6824687d039570b8af5013bcfd38aba48c2f8",
     "from": "trade"
+  },
+  {
+    "package": "trade",
+    "url": "https://github.com/luciu5/trade",
+    "via": ["competitiontoolbox"],
+    "branch": "7c9ef69f40390ddf5ca801ab4347ef3ffbd189bc",
+    "from": "competitiontoolbox"
+  },
+  {
+    "package": "vertical",
+    "url": "https://github.com/luciu5/vertical",
+    "via": ["competitiontoolbox"],
+    "branch": "690ef5a86e12756768d93e5225d2641c9f00626e",
+    "from": "competitiontoolbox"
   }
 ]
