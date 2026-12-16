@@ -8,7 +8,7 @@
 [submodule "coordination"]
 	path = coordination
 	url = https://github.com/luciu5/coordination
-	branch = 1dffd0004a2630e642166d4640fe10cf14a94f52
+	branch = d69b602ff56919fd60b76ec2a9e7c5ec2adf0679
 	registered = false
 [submodule "trade"]
 	path = trade
