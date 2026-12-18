@@ -11,7 +11,7 @@
 [submodule "coordination"]
 	path = coordination
 	url = https://github.com/luciu5/coordination
-	branch = d69b602ff56919fd60b76ec2a9e7c5ec2adf0679
+	branch = 3817f7c46408407732f098764f86edb8373411c7
 	registered = false
 [submodule "trade"]
 	path = trade
@@ -19,5 +19,5 @@
 [submodule "vertical"]
 	path = vertical
 	url = https://github.com/luciu5/vertical
-	branch = 690ef5a86e12756768d93e5225d2641c9f00626e
+	branch = c6e06edfc7c66819012f6af6b5e49827af3fdaae
 	registered = false
