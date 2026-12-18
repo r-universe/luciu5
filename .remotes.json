@@ -10,7 +10,7 @@
     "package": "antitrust",
     "url": "https://github.com/luciu5/antitrust",
     "via": ["trade"],
-    "branch": "5e8f23e6af5afbc124c19ed992ccd51ec6027dfb",
+    "branch": "4230a7086967dc437b748b2917da8f0db1af6d0b",
     "from": "trade"
   },
   {
@@ -24,7 +24,7 @@
     "package": "coordination",
     "url": "https://github.com/luciu5/coordination",
     "via": ["trade"],
-    "branch": "b7e6824687d039570b8af5013bcfd38aba48c2f8",
+    "branch": "3817f7c46408407732f098764f86edb8373411c7",
     "from": "trade"
   },
   {
